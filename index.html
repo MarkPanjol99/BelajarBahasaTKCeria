@@ -1139,10 +1139,10 @@
   }, { passive: false });
 
   /* ================= KONFIGURASI URL API GOOGLE APPS SCRIPT ================= */
-  const DEFAULT_GAS_API_URL = "";
+  const DEFAULT_GAS_API_URL = "https://script.google.com/macros/s/AKfycbwW3tST0ITQ-c5yxbdNdvye6InP6HXzlXEiRimf2dbJVQjqjxVqYQDP20IUHpcW1neTSQ/exec";
 
   function getGasApiUrl() {
-    return localStorage.getItem('gas_api_url_3bahasa') || DEFAULT_GAS_API_URL;
+    return DEFAULT_GAS_API_URL || localStorage.getItem('gas_api_url_3bahasa') || '';
   }
 
   function simpanUrlApiServer() {
