@@ -649,17 +649,15 @@
             <button class="num-btn del" onclick="hapusSatuPin()">⌫</button>
           </div>
           <button class="btn-login-submit" onclick="prosesLoginSiswa()">Mulai Petualangan ▶️</button>
-          <div class="login-hint">
-            PIN Bawaan: Liam (<b>111111</b>), Ava (<b>222222</b>), Noah (<b>333333</b>), Emma (<b>444444</b>)
-          </div>
+          <!-- Petunjuk PIN bawaan sengaja dihilangkan dari antarmuka login. -->
         </div>
 
         <div id="formLoginStaff" style="display:none;">
           <input type="text" id="staffUsername" class="staff-input" placeholder="Username">
           <input type="password" id="staffPassword" class="staff-input" placeholder="Password">
           <button class="btn-login-submit" onclick="prosesLoginStaff()">Masuk Dashboard 🔐</button>
-          <div class="login-hint" id="staffHint">
-            Akun Bawaan Guru: user <b>guru</b> / pass <b>guru123</b>
+          <div class="login-hint" id="staffHint" hidden style="display:none!important" aria-hidden="true">
+            Akun bawaan disembunyikan dari antarmuka login.
           </div>
         </div>
       </div>
