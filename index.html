@@ -589,6 +589,106 @@
       .node-wrapper.kanan { padding-left: 36px; }
       .modul-node { width: 255px; }
     }
+
+    /* ================= PREMIUM PLAYFUL 3D UI/UX REFRESH ================= */
+    :root {
+      --frame-mint: #78b9ae;
+      --canvas-cream: #f7fbff;
+      --clay-white: #ffffff;
+      --text-dark: #25324b;
+      --text-muted: #64748b;
+      --clay-shadow: 0 14px 28px rgba(49, 76, 111, .12), 0 4px 8px rgba(49, 76, 111, .06), inset 0 2px 3px rgba(255,255,255,.96);
+      --clay-pill: 0 6px 14px rgba(49, 76, 111, .10), inset 0 2px 3px rgba(255,255,255,.95);
+    }
+    body { background: radial-gradient(circle at 12% 8%, #fff5d6 0, transparent 28%), radial-gradient(circle at 90% 88%, #d8f7e9 0, transparent 30%), linear-gradient(135deg,#e7f5ff 0%,#f5f1ff 48%,#fff7e6 100%); }
+    .tablet-shell { max-width: 1360px; background: linear-gradient(145deg,#9adfd1,#78b9ae 55%,#6e9fc0); padding: 10px; border-radius: 32px; box-shadow: 0 28px 65px rgba(44,73,102,.22), inset 0 3px 6px rgba(255,255,255,.8), inset 0 -4px 8px rgba(27,65,83,.12); }
+    .tablet-screen { background: #f8fbff; border-radius: 25px; box-shadow: inset 0 1px 4px rgba(55,88,120,.06); }
+    button, .avatar-pick-card, .lang-portal, .modul-node, .nusa-banner, .nav-item, .kid-nav-btn { transition: transform .18s ease, box-shadow .18s ease, filter .18s ease, background-color .18s ease; }
+    button:focus-visible, input:focus-visible, .avatar-pick-card:focus-visible { outline: 3px solid #4f9de8; outline-offset: 3px; }
+    button:hover, .avatar-pick-card:hover, .lang-portal:hover, .modul-node:hover { filter: saturate(1.06); }
+    .login-screen { background: radial-gradient(circle at 18% 16%,rgba(255,255,255,.75) 0 5%,transparent 5.5%), radial-gradient(circle at 83% 24%,rgba(255,255,255,.5) 0 4%,transparent 4.5%), linear-gradient(160deg,#72caff 0%,#a7e4ff 40%,#d9f6d5 76%,#b8edbd 100%); padding: 24px 16px; }
+    .login-card { max-width: 490px; padding: 28px 26px; border-radius: 34px; background: linear-gradient(155deg,#fff 0%,#fffdf8 70%,#f3fbff 100%); border: 3px solid rgba(255,255,255,.96); box-shadow: 0 24px 48px rgba(43,84,120,.18), 0 5px 12px rgba(43,84,120,.07), inset 0 3px 7px #fff; }
+    .mascot-svg-wrap { width: 82px; height: 82px; background: linear-gradient(145deg,#fff0a8,#ffca66); box-shadow: 0 12px 24px rgba(244,180,64,.35), inset 0 3px 7px #fff; }
+    .login-title { color: #e2765b; font-size: clamp(1.4rem,3vw,1.8rem); letter-spacing: -.35px; }
+    .login-sub { line-height: 1.5; color: #64748b; }
+    .role-tabs { background: #edf3f6; border: 1px solid #e2edf2; box-shadow: inset 0 2px 5px rgba(46,74,100,.08); }
+    .role-tab { min-height: 42px; border-radius: 14px; }
+    .role-tab.active { background: linear-gradient(145deg,#62b8a8,#388f87); box-shadow: 0 4px 0 #28766f, 0 7px 13px rgba(56,143,135,.2), inset 0 2px 3px rgba(255,255,255,.45); }
+    .step-label { font-size: .86rem; margin-top: 4px; }
+    .avatar-pick-card { border: 2px solid #e4edf2; border-radius: 22px; background: linear-gradient(180deg,#fff,#f5faff); box-shadow: 0 5px 0 #e3edf2, 0 8px 14px rgba(47,76,101,.06); }
+    .avatar-pick-card:hover { transform: translateY(-2px); }
+    .avatar-pick-card.selected { background: linear-gradient(180deg,#e4fbff,#c7f3f2); border-color: #45c9c2; box-shadow: 0 5px 0 #36aaa5, 0 9px 16px rgba(54,170,165,.18); }
+    .avatar-pick-icon { background: linear-gradient(145deg,#fff,#eaf6ff); }
+    .pin-display { background: linear-gradient(180deg,#f8fbff,#edf4f8); border-color: #dce8f0; box-shadow: inset 0 3px 7px rgba(44,76,102,.08); min-height: 58px; }
+    .num-btn { border-radius: 18px; background: linear-gradient(180deg,#fff,#e5f4ff); color: #315b86; box-shadow: 0 5px 0 #b8d9ed, 0 8px 12px rgba(47,76,101,.07), inset 0 2px 3px #fff; }
+    .num-btn:hover { transform: translateY(-1px); }
+    .num-btn.clear { background: linear-gradient(180deg,#fff4c9,#ffe49a); box-shadow: 0 5px 0 #e8c66a, inset 0 2px 3px #fff; }
+    .num-btn.del { background: linear-gradient(180deg,#ffe9ee,#ffd4df); box-shadow: 0 5px 0 #e9aab9, inset 0 2px 3px #fff; }
+    .staff-input { background: #f7fbff; border: 2px solid #dce9f1; border-radius: 17px; padding: 14px 15px; }
+    .staff-input:focus { outline: none; border-color: #62b8d7; box-shadow: 0 0 0 4px rgba(98,184,215,.16); }
+    .btn-login-submit { background: linear-gradient(180deg,#80c99b,#399b7b); box-shadow: 0 6px 0 #26775f, 0 10px 20px rgba(38,119,95,.2), inset 0 2px 4px rgba(255,255,255,.65); border-radius: 20px; }
+    .btn-login-submit:hover { transform: translateY(-1px); filter: brightness(1.03); }
+    .sidebar { background: linear-gradient(180deg,#f2f8ff 0%,#e9f3ff 100%); border-right: 1px solid #dce9f5; }
+    .sidebar-brand { border-color: #d9e8f3; }
+    .brand-avatar { background: linear-gradient(145deg,#83d8cf,#479fba); box-shadow: 0 5px 0 #3c8ca4, 0 9px 16px rgba(60,140,164,.16), inset 0 2px 4px rgba(255,255,255,.75); }
+    .brand-text-title { color: #25486a; }
+    .brand-text-sub { color: #6c8ba6; }
+    .nav-item { border-radius: 14px; }
+    .nav-item:hover { transform: translateX(2px); background: rgba(255,255,255,.8); }
+    .nav-item.active { background: linear-gradient(110deg,#d9f4f1,#c8e9ff); color: #245f77; box-shadow: 0 4px 0 #b4dce8; }
+    .main-area { background: linear-gradient(145deg,#fbfdff,#f3f8ff); }
+    .staff-header-card { border-radius: 24px; box-shadow: 0 8px 0 rgba(185,213,232,.7), 0 14px 26px rgba(53,91,125,.08); border: 1px solid rgba(255,255,255,.9); }
+    .kpi-card, .panel-soft, .smart-card, .student-overview-card { border-radius: 22px; border-color: #e2edf5; box-shadow: 0 6px 0 rgba(213,229,240,.75), 0 10px 22px rgba(50,83,112,.06), inset 0 2px 3px rgba(255,255,255,.9); }
+    .kpi-card:hover, .smart-card:hover, .student-overview-card:hover { transform: translateY(-2px); }
+    .filter-pill, .search-pill { border-color: #dbe8f2; background: #fff; }
+    input, select, textarea { accent-color: #36a7a0; }
+    .kid-world { background: radial-gradient(circle at 12% 18%,rgba(255,255,255,.28) 0 2%,transparent 2.5%), radial-gradient(circle at 86% 34%,rgba(255,255,255,.3) 0 1.8%,transparent 2.3%), linear-gradient(180deg,#66c8ff 0%,#b8eaff 39%,#dff8cf 75%,#b7efb9 100%); }
+    .kid-header { background: rgba(255,255,255,.72); border-bottom-color: rgba(255,255,255,.95); box-shadow: 0 4px 14px rgba(52,103,133,.05); }
+    .kid-profile-pill { border-color: #ffe08a; box-shadow: 0 4px 0 #f1d16f, 0 8px 15px rgba(49,76,111,.09); }
+    .kid-star-counter { box-shadow: 0 4px 0 #eab308, 0 7px 12px rgba(49,76,111,.1); }
+    .kid-scroll-area { scrollbar-color: #9bd8d0 transparent; scrollbar-width: thin; }
+    .nusa-banner { border-radius: 26px; box-shadow: 0 6px 0 #b5dff2, 0 12px 22px rgba(45,91,126,.1), inset 0 3px 5px #fff; }
+    .nusa-banner:hover { transform: translateY(-2px); }
+    .nusa-mascot { box-shadow: 0 5px 0 #06b98f, 0 8px 14px rgba(6,214,160,.2), inset 0 2px 4px rgba(255,255,255,.8); }
+    .lang-portal { box-shadow: 0 5px 0 #d3e1ed, 0 9px 14px rgba(49,76,111,.07); }
+    .lang-portal:hover { transform: translateY(-3px); }
+    .lang-portal.indo.active { box-shadow: 0 5px 0 #e63946, 0 9px 15px rgba(230,57,70,.15); }
+    .lang-portal.inggris.active { box-shadow: 0 5px 0 #1971c2, 0 9px 15px rgba(25,113,194,.15); }
+    .lang-portal.jawa.active { box-shadow: 0 5px 0 #e67700, 0 9px 15px rgba(230,119,0,.15); }
+    .island-btn { border-radius: 16px; box-shadow: 0 4px 0 #d4e2ed; background: linear-gradient(180deg,#fff,#f3f9ff); }
+    .island-btn.active { box-shadow: 0 4px 0 #d97706, 0 7px 12px rgba(217,119,6,.12); }
+    .modul-node { border-radius: 25px; box-shadow: 0 6px 0 #059669, 0 12px 20px rgba(30,90,75,.12), inset 0 2px 4px #fff; }
+    .modul-node:hover { transform: translateY(-3px) scale(1.01); }
+    .modul-node.aktif-sekarang { box-shadow: 0 6px 0 #d97706, 0 12px 22px rgba(217,119,6,.22); }
+    .modul-node.terkunci { box-shadow: 0 5px 0 #a8b6c7; }
+    .trophy-card { border-radius: 22px; box-shadow: 0 5px 0 #eab308, 0 9px 16px rgba(49,76,111,.08); }
+    .kid-bottom-nav { border-top-color: #ffe08a; box-shadow: 0 -5px 18px rgba(45,91,126,.09); }
+    .kid-nav-btn { min-width: 76px; }
+    .kid-nav-btn.active { box-shadow: 0 3px 0 #eab308; }
+    .quiz-box { border-radius: 28px; box-shadow: 0 7px 0 #a8d9f3, 0 14px 26px rgba(45,91,126,.12); }
+    .progress-bar-bg { background: #e8f0f6; }
+    .progress-bar-fill { background: linear-gradient(90deg,#55d6a5,#4bb9ec); }
+    .btn-suara { background: linear-gradient(180deg,#55c8ee,#1687c1); box-shadow: 0 4px 0 #12669a; }
+    .mic-status-pill { box-shadow: 0 4px 0 #d2e0eb; }
+    .pilihan-btn { border-color: #9de8de; background: linear-gradient(180deg,#fff,#e9fffb); box-shadow: 0 5px 0 #60cdbf, 0 8px 14px rgba(49,76,111,.06); }
+    .puzzle-slot { border-color: #a99af4; background: #f5f2ff; }
+    .huruf-btn { box-shadow: 0 4px 0 #eab308, 0 7px 12px rgba(49,76,111,.08); }
+    .modal-card { border-color: #ffe08a; box-shadow: 0 22px 48px rgba(29,52,75,.24); }
+    .modal-btn { background: linear-gradient(180deg,#55d6a5,#159b78); box-shadow: 0 5px 0 #08785c; }
+    @media (max-width: 820px) {
+      .tablet-shell { background: transparent; }
+      .sidebar { background: linear-gradient(90deg,#f2f8ff,#e7f5ff); }
+      .nav-item.active { box-shadow: 0 3px 0 #b4dce8; }
+      .login-card { padding: 24px 18px; }
+      .kid-scroll-area { padding-left: 12px; padding-right: 12px; }
+      .lang-cards-row { gap: 8px; }
+      .lang-portal { padding: 11px 5px; }
+      .portal-name { font-size: .82rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+
   </style>
 </head>
 <body>
