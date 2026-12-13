@@ -649,18 +649,12 @@
             <button class="num-btn del" onclick="hapusSatuPin()">⌫</button>
           </div>
           <button class="btn-login-submit" onclick="prosesLoginSiswa()">Mulai Petualangan ▶️</button>
-          <div class="login-hint">
-            PIN Bawaan: Liam (<b>111111</b>), Ava (<b>222222</b>), Noah (<b>333333</b>), Emma (<b>444444</b>)
-          </div>
         </div>
 
         <div id="formLoginStaff" style="display:none;">
           <input type="text" id="staffUsername" class="staff-input" placeholder="Username">
           <input type="password" id="staffPassword" class="staff-input" placeholder="Password">
           <button class="btn-login-submit" onclick="prosesLoginStaff()">Masuk Dashboard 🔐</button>
-          <div class="login-hint" id="staffHint">
-            Akun Bawaan Guru: user <b>guru</b> / pass <b>guru123</b>
-          </div>
         </div>
       </div>
     </div>
@@ -1579,9 +1573,6 @@
       document.getElementById('formLoginStaff').style.display = 'block';
       document.getElementById('staffUsername').value = '';
       document.getElementById('staffPassword').value = '';
-      document.getElementById('staffHint').innerHTML = role === 'guru'
-        ? 'Akun Bawaan Guru: user <b>guru</b> / pass <b>guru123</b>'
-        : 'Akun Bawaan Admin: user <b>admin</b> / pass <b>admin123</b>';
     }
   }
 
